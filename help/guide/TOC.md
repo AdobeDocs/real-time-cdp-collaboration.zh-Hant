@@ -2,9 +2,9 @@
 user-guide-title: Real-Time CDP Collaboration
 breadcrumb-title: Real-Time CDP Collaboration
 user-guide-description: Adobe Real-Time CDP Collaboration 可實現廣告商和發佈者之間順暢且安全的資料共用和協作，促進即時客群洞察和個人化行銷策略。
-source-git-commit: 7868742d243ee31b58eb27020881159c94e96661
+source-git-commit: f797bc656d9ad89b480c42bf4b7d221a4548fa2a
 workflow-type: tm+mt
-source-wordcount: '289'
+source-wordcount: '295'
 ht-degree: 32%
 ---
 
@@ -21,6 +21,7 @@ ht-degree: 32%
 * 設定 {#setup}
   * [設定區段概觀](./setup/setup-overview.md)
   * [入門並管理您的帳戶](./setup/onboard-account.md)
+  * {hide-from-toc}[父帳戶和子帳戶](./setup/create-child-account.md)
   * {hide-from-toc}[對象總覽](./setup/audiences-overview.md)
   * Source和管理對象 {#source-audiences}
     * [來源概觀](./setup/source-overview.md)
@@ -69,7 +70,7 @@ ht-degree: 32%
     * [建立AMC測量報表](./collaborate/advertising-platforms/amc-measure.md)
     * {hide-from-toc}[交易台設定檔擴充(Alpha)](./collaborate/advertising-platforms/trade-desk-profile-enrichment.md)
 * 目的地 {#destinations}
-  * [概覽](/help/guide/destinations/overview.md)
+  * [概觀](/help/guide/destinations/overview.md)
   * [設定和管理雲端儲存空間目的地](./destinations/manage-destinations.md)
   * [雲端儲存空間目的地需求](./destinations/cloud-storage-destination-requirements.md)
   * [將Adobe Experience Platform設定為目的地](./destinations/experience-platform.md)
